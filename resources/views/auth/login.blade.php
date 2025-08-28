@@ -1,5 +1,8 @@
 <x-guest-layout>
-    <div class="min-h-screen flex items-center justify-center bg-white">
+    <div class="min-h-screen flex flex-col items-center justify-center bg-white">
+        <div class="flex justify-center mb-12">
+            <img src="{{ asset('images/logo.png') }}" alt="App Logo" class="h-20 w-auto">
+        </div>
         <div class="max-w-md w-full space-y-8">
             <div>
                 <h2 class="mt-6 text-center text-3xl font-bold text-black">
